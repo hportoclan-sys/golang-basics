@@ -12,4 +12,5 @@ func main() {
 
 	// Llamando a un paquete
 	variables.MuestroVariables() // pkg.func()
+	variables.RestoVariables()
 }
